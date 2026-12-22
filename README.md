@@ -31,6 +31,7 @@ Product Manager & Software Engineer
 
 ### Cloud / Infra
 ![GCP](https://img.shields.io/badge/GCP-333333?style=for-the-badge&logo=googlecloud)
+![AWS](https://img.shields.io/badge/AWS-333333?style=for-the-badge&logo=amazonaws)
 ![Docker](https://img.shields.io/badge/Docker-333333?style=for-the-badge&logo=docker)
 
 ---
