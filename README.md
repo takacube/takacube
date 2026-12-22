@@ -1,8 +1,6 @@
 <!--![takacube's GitHub Stats](https://github-readme-stats.vercel.app/api?username=takacube&show_icons=true&theme=cobalt&count_private=true&include_all_commits=true)-->
 Hello there 👋
 
-![](./profile-3d-contrib/profile-gitblock.svg)
-
 
 Product Manager & Software Engineer 
 
@@ -62,3 +60,9 @@ Product Manager & Software Engineer
 ## 📫 Contact
 
 - GitHub: https://github.com/takacube
+
+---
+
+## 📈 Activity
+
+<img src="./profile-3d-contrib/profile-gitblock.svg" width="600" alt="3D contribution calendar">
